@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- This layout shows the selected story details -->
+<!-- It includes the image, title, description, bookmark button, and related stories -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- This shows the large story image -->
+    <ImageView
+        android:id="@+id/detail_image"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/football1"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This shows the story title -->
+    <TextView
+        android:id="@+id/title_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- This shows the story description -->
+    <TextView
+        android:id="@+id/description_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This button saves the story as a bookmark -->
+    <Button
+        android:id="@+id/bookmark_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bookmark Story"
+        android:layout_marginBottom="16dp" />
+
+    <!-- This is the title for the related stories section -->
+    <TextView
+        android:id="@+id/related_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Related Stories"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- This RecyclerView shows related stories -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/related_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

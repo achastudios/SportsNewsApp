@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- This is the app name -->
+    <string name="app_name">Sports News Feed</string>
+
+    <!-- These are home screen texts -->
+    <string name="home_title">Sports News Feed</string>
+    <string name="search_hint">Search by category</string>
+    <string name="view_bookmarks">View Bookmarks</string>
+    <string name="featured_matches">Featured Matches</string>
+    <string name="latest_sports_news">Latest Sports News</string>
+
+    <!-- These are detail screen texts -->
+    <string name="bookmark_story">Bookmark Story</string>
+    <string name="related_stories">Related Stories</string>
+
+    <!-- These are bookmark screen texts -->
+    <string name="bookmarked_stories">Bookmarked Stories</string>
+
+    <!-- These are common texts -->
+    <string name="category_label">Category: </string>
+
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- This layout is for the home screen -->
+<!-- It shows the search bar, featured stories, latest stories, and bookmark button -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- This is the title text -->
+    <TextView
+        android:id="@+id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sports News Feed"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- This input is used to search by category -->
+    <EditText
+        android:id="@+id/search_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search by category"
+        android:layout_marginBottom="12dp" />
+
+    <!-- This button opens the bookmark screen -->
+    <Button
+        android:id="@+id/bookmark_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Bookmarks"
+        android:layout_marginBottom="16dp" />
+
+    <!-- This is the title for the featured stories section -->
+    <TextView
+        android:id="@+id/featured_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Featured Matches"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- This RecyclerView shows the horizontal featured stories -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/featured_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- This is the title for the latest news section -->
+    <TextView
+        android:id="@+id/latest_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Latest Sports News"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- This RecyclerView shows the vertical latest stories -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/latest_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- This is one row for the vertical latest, bookmark, and related RecyclerViews -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <!-- This shows the story image -->
+    <ImageView
+        android:id="@+id/story_image"
+        android:layout_width="110dp"
+        android:layout_height="90dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/football1"
+        android:layout_marginEnd="12dp" />
+
+    <!-- This layout stores the story text -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- This shows the story title -->
+        <TextView
+            android:id="@+id/title_value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <!-- This shows the story category -->
+        <TextView
+            android:id="@+id/category_value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" />
+    </LinearLayout>
+
+</LinearLayout>
